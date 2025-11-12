@@ -1,0 +1,10 @@
+{
+  "name": "GC Brief Generator",
+  "id": "gc-brief-generator",
+  "api": "1.0.0",
+  "main": "code.ts",
+  "editorType": ["figma"],
+  "relaunchButtons": [
+    { "command": "generate", "name": "Generate GC Brief UI" }
+  ]
+}
